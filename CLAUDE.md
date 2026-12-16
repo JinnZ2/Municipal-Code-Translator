@@ -12,7 +12,7 @@ Municipal-Code-Translator/
 ├── requirements.txt          # Python dependencies
 ├── .gitignore                # Git ignore rules
 ├── README.md                 # Project documentation and usage examples
-├── LICENSE                   # MIT License
+├── LICENSE                   # CC0 1.0 Universal
 └── CLAUDE.md                 # This file
 ```
 
